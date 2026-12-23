@@ -2,7 +2,7 @@
 
 WordPress and WooCommerce developer moving into AI integration work. Based in Costa Rica, remote since 2013, fluent in English and Spanish.
 
-For 13 years I've supported and built on hundreds of client sites: custom plugins and child themes, WooCommerce and ERP/CRM integrations, payment and checkout problems, hosting and performance issues, and security cleanups. Now I'm putting that experience into connecting AI models to the systems businesses already use.
+For 13 years I've supported and built on a wide range of client sites: custom plugins and child themes, WooCommerce and ERP/CRM integrations, payment and checkout problems, hosting and performance issues, and security cleanups. Now I'm putting that experience into connecting AI models to the systems businesses already use.
 
 ## AI integration projects
 
