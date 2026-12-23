@@ -10,7 +10,7 @@ These were built with Claude (Anthropic's AI model). I defined each problem and 
 
 | Project | What it does |
 |---|---|
-| [wp-mcp-server](https://github.com/jPdeveloper26/wp-mcp-server) | Read-only MCP server that lets Claude check a WordPress and WooCommerce site: orders, products, plugin updates, Site Health. Includes an agent loop with step and cost limits. Listed on [Glama](https://glama.ai/mcp/servers/jPdeveloper26/wp-mcp-server) with an A grade for tool quality |
+| [wp-mcp-server](https://github.com/jPdeveloper26/wp-mcp-server) | MCP server that lets Claude check a WordPress and WooCommerce site: orders, products, plugin updates, Site Health. Read-only by default, with optional write tools that need a preview and approval. Includes an agent loop with step and cost limits. Listed on [Glama](https://glama.ai/mcp/servers/jPdeveloper26/wp-mcp-server) with an A grade for tool quality |
 | [wp-support-rag](https://github.com/jPdeveloper26/wp-support-rag) | Support assistant that answers only from a help center, cites its sources and escalates when unsure, with an eval suite that tracks retrieval and answer quality |
 | [support-email-to-ticket](https://github.com/jPdeveloper26/support-email-to-ticket) | Turns raw customer emails into validated JSON tickets using Claude tool use with a strict schema |
 | [support-email-to-ticket-py](https://github.com/jPdeveloper26/support-email-to-ticket-py) | The same tool in Python with Pydantic, with a TypeScript vs Python comparison |
