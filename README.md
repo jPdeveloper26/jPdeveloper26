@@ -4,9 +4,19 @@ WordPress and WooCommerce developer moving into AI integration work. Based in Co
 
 For 13 years I've supported and built on a wide range of client sites: custom plugins and child themes, WooCommerce and ERP/CRM integrations, payment and checkout problems, hosting and performance issues, and security cleanups. Now I'm putting that experience into connecting AI models to the systems businesses already use.
 
+## Main project: BrokenPress
+
+**[BrokenPress](https://github.com/jPdeveloper26/brokenpress)** generates broken WordPress sites for training and evaluating AI agents on real support work. An agent gets only the customer's ticket and a set of tools (WP-CLI, the error log, page fetches, file reads). It has to investigate over many steps and fix the real cause. Then it's scored on three things: whether the problem is gone, whether anything else on the site changed, and whether it named the right root cause.
+
+- Eight fault families from common support tickets: plugin conflicts, a must-use plugin fatal error, spam signups, URL mismatches, stuck maintenance mode, damaged admin roles, a hacked site, and missed scheduled posts.
+- Each family has a reference fix and at least four plausible wrong fixes. A soundness check proves the reference fixes work and the wrong ones fail: 400/400 locally, and every family also passes on WP-Bench's official Docker image.
+- It runs any OpenAI-compatible model, local or hosted. The first baseline with Qwen3 8B is running now.
+
+Related: [wp-troubleshoot-bench](https://github.com/jPdeveloper26/wp-troubleshoot-bench), a one-shot troubleshooting suite in the format of [WP-Bench](https://github.com/WordPress/wp-bench), the official WordPress AI benchmark, proposed upstream in [WordPress/wp-bench#102](https://github.com/WordPress/wp-bench/issues/102).
+
 ## AI integration projects
 
-These were built with Claude (Anthropic's AI model). I defined each problem and its requirements from real support and maintenance work, Claude wrote the code and tests, and I reviewed and tested them. Each README explains how it works and the design decisions.
+All of these, BrokenPress included, were built with Claude (Anthropic's AI model). I defined each problem and its requirements from real support and maintenance work, Claude wrote the code and tests, and I reviewed and tested them. Each README explains how it works and the design decisions.
 
 | Project | What it does |
 |---|---|
@@ -28,7 +38,7 @@ These were built with Claude (Anthropic's AI model). I defined each problem and 
 
 ## Skills
 
-**AI integration:** Claude API, tool use and structured outputs, MCP servers, RAG, evals, prompt-injection defenses
+**AI integration:** Claude API, tool use and structured outputs, MCP servers, RAG, evals, agent environments and benchmarks, prompt-injection defenses
 **Languages:** PHP, JavaScript, TypeScript, Python, SQL
 **WordPress:** plugin and theme development, WooCommerce, ACF, Elementor, REST API, performance, security
 **Integrations:** REST APIs, webhooks, payment gateways, HubSpot, Salesforce, Zapier, ERP and CRM sync
