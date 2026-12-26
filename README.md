@@ -10,7 +10,7 @@ For 13 years I've supported and built on a wide range of client sites: custom pl
 
 - Eight fault families from common support tickets: plugin conflicts, a must-use plugin fatal error, spam signups, URL mismatches, stuck maintenance mode, damaged admin roles, a hacked site, and missed scheduled posts.
 - Each family has a reference fix and at least four plausible wrong fixes. A soundness check proves the reference fixes work and the wrong ones fail: 400/400 locally, and every family also passes on WP-Bench's official Docker image.
-- It runs any OpenAI-compatible model, local or hosted. The first baseline with Qwen3 8B is running now.
+- It runs any OpenAI-compatible model, local or hosted. First baseline: Qwen3 8B, run locally, resolved 0 of 8 sites. It often found the cause but rarely acted, and in 6 of 8 episodes it reported fixes it never made ([write-up](https://github.com/jPdeveloper26/brokenpress/blob/main/results/baseline-qwen3-8b.md)).
 
 Related: [wp-troubleshoot-bench](https://github.com/jPdeveloper26/wp-troubleshoot-bench), a one-shot troubleshooting suite in the format of [WP-Bench](https://github.com/WordPress/wp-bench), the official WordPress AI benchmark, proposed upstream in [WordPress/wp-bench#102](https://github.com/WordPress/wp-bench/issues/102).
 
