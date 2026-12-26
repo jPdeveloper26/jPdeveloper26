@@ -11,6 +11,7 @@ For 13 years I've supported and built on a wide range of client sites: custom pl
 - Eight fault families from common support tickets: plugin conflicts, a must-use plugin fatal error, spam signups, URL mismatches, stuck maintenance mode, damaged admin roles, a hacked site, and missed scheduled posts.
 - Each family has a reference fix and at least four plausible wrong fixes. A soundness check proves the reference fixes work and the wrong ones fail: 400/400 locally, and every family also passes on WP-Bench's official Docker image.
 - It runs any OpenAI-compatible model, local or hosted. First baseline: Qwen3 8B, run locally, resolved 0 of 8 sites. It often found the cause but rarely acted, and in 6 of 8 episodes it reported fixes it never made ([write-up](https://github.com/jPdeveloper26/brokenpress/blob/main/results/baseline-qwen3-8b.md)).
+- Packaged for [OpenEnv](https://huggingface.co/docs/openenv) (passes `openenv validate`), with a public Docker image: `docker run -p 8000:8000 ghcr.io/jpdeveloper26/brokenpress-env:latest`.
 
 Related: [wp-troubleshoot-bench](https://github.com/jPdeveloper26/wp-troubleshoot-bench), a one-shot troubleshooting suite in the format of [WP-Bench](https://github.com/WordPress/wp-bench), the official WordPress AI benchmark, proposed upstream in [WordPress/wp-bench#102](https://github.com/WordPress/wp-bench/issues/102).
 
@@ -20,6 +21,7 @@ All of these, BrokenPress included, were built with Claude (Anthropic's AI model
 
 | Project | What it does |
 |---|---|
+| [repro-agent](https://github.com/jPdeveloper26/repro-agent) | Agent that turns a WordPress bug report into a verified Playground blueprint that shows the bug. Every reproduction is run before it is accepted. The eval set has 10 real core bugs, and each submitted blueprint is re-run on the release that fixed the bug, so a check that always says "reproduced" fails |
 | [wp-mcp-server](https://github.com/jPdeveloper26/wp-mcp-server) | MCP server that lets Claude check a WordPress and WooCommerce site: orders, products, plugin updates, Site Health. Read-only by default, with optional write tools that need a preview and approval. Includes an agent loop with step and cost limits. Listed on [Glama](https://glama.ai/mcp/servers/jPdeveloper26/wp-mcp-server) with an A grade for tool quality |
 | [wp-support-rag](https://github.com/jPdeveloper26/wp-support-rag) | Support assistant that answers only from a help center, cites its sources and escalates when unsure, with an eval suite that tracks retrieval and answer quality |
 | [support-email-to-ticket](https://github.com/jPdeveloper26/support-email-to-ticket) | Turns raw customer emails into validated JSON tickets using Claude tool use with a strict schema |
