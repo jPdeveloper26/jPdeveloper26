@@ -15,6 +15,15 @@ For 13 years I've supported and built on a wide range of client sites: custom pl
 
 Related: [wp-troubleshoot-bench](https://github.com/jPdeveloper26/wp-troubleshoot-bench), a one-shot troubleshooting suite in the format of [WP-Bench](https://github.com/WordPress/wp-bench), the official WordPress AI benchmark, proposed upstream in [WordPress/wp-bench#102](https://github.com/WordPress/wp-bench/issues/102).
 
+## Open-source contributions
+
+- [WooCommerce #72862](https://github.com/woocommerce/woocommerce/pull/72862): deleting a tax class could remove the tax rates of another class with a similar name, such as `1` and `001`. Approved by a WooCommerce maintainer after testing.
+- [WooCommerce #72856](https://github.com/woocommerce/woocommerce/pull/72856): with HPOS caching, an order written while it was being read could stay cached with old data. In review.
+- [WordPress core #17257](https://github.com/WordPress/wordpress-develop/pull/17257): network options couldn't be updated when the object cache outlived their database row ([Trac #63594](https://core.trac.wordpress.org/ticket/63594)).
+- Test reports on WordPress core patches in Trac.
+
+Each fix comes with regression tests that fail without it.
+
 ## AI integration projects
 
 All of these, BrokenPress included, were built with Claude (Anthropic's AI model). I defined each problem and its requirements from real support and maintenance work, Claude wrote the code and tests, and I reviewed and tested them. Each README explains how it works and the design decisions.
